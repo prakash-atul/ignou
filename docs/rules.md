@@ -1,0 +1,11 @@
+# Few Conventions
+- For language: `ISO 639-3`, an international standard that assigns a unique three-letter code to every language available in `languages.json`.
+- File Naming Convention
+  - Format: ```questiontype_coursecode_languagecode_year_session.pdf```
+  - Example: ```qp_mps-003_hin_2026_june.pdf```.
+- `questiontype`: `qp` for question paper & `aw` for assignment work.
+- `session`: `june` & `december`.
+- `coursecode`: by ignou.
+- A seperate file named `courses.json` will contain `code` and `name` from where indexing for search in both PYQs and Assignments section will be created.
+- `pyqs.json` will contain available solved previous year questions list and its metadata.
+- `assignments.json`  will contain available solved assignment questions list and its metadata.

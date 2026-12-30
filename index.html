@@ -1,0 +1,929 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IGNOU Previous Year Question Papers &amp; Assignments</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#004373',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#005B99',
+        'light-on-primary-container': '#AED2FF',
+        'light-secondary': '#4B607A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C8DFFD',
+        'light-on-secondary-container': '#4D627C',
+        'light-tertiary': '#683200',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#8B4501',
+        'light-on-tertiary-container': '#FFC299',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#191C20',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D8DADF',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3F9',
+        'light-surface-container': '#ECEEF3',
+        'light-surface-container-high': '#E7E8EE',
+        'light-surface-container-highest': '#E1E2E8',
+        'light-on-surface': '#191C20',
+        'light-surface-variant': '#DDE3EE',
+        'light-on-surface-variant': '#414750',
+        'light-outline': '#717781',
+        'light-outline-variant': '#C1C7D2',
+        'light-inverse-surface': '#2E3135',
+        'light-inverse-on-surface': '#EFF0F6',
+        'light-inverse-primary': '#9ECAFF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#9ECAFF',
+        'dark-on-primary': '#003258',
+        'dark-primary-container': '#005B99',
+        'dark-on-primary-container': '#AED2FF',
+        'dark-secondary': '#B2C8E6',
+        'dark-on-secondary': '#1C3249',
+        'dark-secondary-container': '#334861',
+        'dark-on-secondary-container': '#A1B7D4',
+        'dark-tertiary': '#FFB785',
+        'dark-on-tertiary': '#502500',
+        'dark-tertiary-container': '#8B4501',
+        'dark-on-tertiary-container': '#FFC299',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111418',
+        'dark-on-background': '#E1E2E8',
+        'dark-surface': '#111418',
+        'dark-surface-dim': '#111418',
+        'dark-surface-bright': '#37393E',
+        'dark-surface-container-lowest': '#0B0E12',
+        'dark-surface-container-low': '#191C20',
+        'dark-surface-container': '#1D2024',
+        'dark-surface-container-high': '#272A2F',
+        'dark-surface-container-highest': '#323539',
+        'dark-on-surface': '#E1E2E8',
+        'dark-surface-variant': '#414750',
+        'dark-on-surface-variant': '#C1C7D2',
+        'dark-outline': '#8B919B',
+        'dark-outline-variant': '#414750',
+        'dark-inverse-surface': '#E1E2E8',
+        'dark-inverse-on-surface': '#2E3135',
+        'dark-inverse-primary': '#1261A0',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+
+  <div id="app-shell" class="min-h-[884px] w-full max-w-md mx-auto flex flex-col px-page-margin py-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Minimalist Brand Header -->
+    <header class="flex items-center justify-between gap-gutter-md pb-gutter-xl">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-8 h-8 rounded-sm bg-light-primary-container text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+        </div>
+        <div>
+          <span class="font-headline text-headline-sm text-light-on-surface block leading-none" data-design-text-token="headline-sm">IGNOU PYQs &amp; Assignments</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="flex-1 flex flex-col gap-gutter-xl">
+
+      <!-- Top-Level Mode Switcher: PYQs | Assignments -->
+      <div role="tablist" aria-label="Resource type" class="grid grid-cols-2 p-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded gap-gutter-xs">
+        <button type="button" role="tab" id="mode-pyqs" data-mode="pyqs" aria-selected="true" tabindex="0" class="mode-tab px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change ease-state-change">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">PYQs</span>
+        </button>
+        <button type="button" role="tab" id="mode-assignments" data-mode="assignments" aria-selected="false" tabindex="-1" class="mode-tab px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Assignments</span>
+        </button>
+      </div>
+
+      <!-- PYQs Tab Panel -->
+      <div id="pyqs-panel" role="tabpanel" aria-labelledby="mode-pyqs" class="flex flex-col gap-gutter-xl">
+        <!-- Compact Search Section -->
+        <section id="search-section" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">IGNOU Solved Papers</h1>
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Search by course code to download solved IGNOU previous year question papers.</p>
+          </div>
+
+          <!-- Course Code Search -->
+          <div class="flex flex-col gap-gutter-sm">
+            <!-- Search Form -->
+            <!-- COMPONENT: searchbar-standard -->
+            <form id="paper-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xs focus-within:border-light-primary-container">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant pl-gutter-sm shrink-0" aria-hidden="true">search</span>
+              <input id="search-input" type="search" aria-label="Search by course code" placeholder="Enter course code, e.g. MPS-003" autocomplete="off" class="w-full min-w-0 bg-transparent border-0 p-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+              <button id="search-submit-btn" type="submit" aria-label="Search papers" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-sm">Search</span>
+              </button>
+            </form>
+
+            <!-- Subtle Quick-Example Triggers -->
+            <div id="quick-hints" class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Try:</span>
+              <button type="button" data-quick-query="MPS-003" class="quick-chip font-mono text-mono-sm text-light-primary bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">MPS-003</button>
+              <button type="button" data-quick-query="MPS-001" class="quick-chip font-mono text-mono-sm text-light-primary bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">MPS-001</button>
+              <button type="button" id="see-all-courses-btn" class="font-label text-label-sm text-light-secondary bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">See all</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured / Sample Papers (Shown by default before searching) -->
+        <section id="featured-papers-section" class="flex flex-col gap-gutter-md pb-section">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Frequent Searches</h2>
+          <div id="featured-papers-list" class="flex flex-col gap-gutter-md"></div>
+        </section>
+
+        <!-- Search Results Section (Shown when user searches by Course Code) -->
+        <section id="results-section" hidden class="flex flex-col gap-gutter-xl pb-section">
+          <!-- Results Summary Bar -->
+          <div class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <p id="results-summary" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0 solved papers</p>
+            <button id="clear-search-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-secondary hover:underline">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+              <span data-design-text-token="label-sm">Clear</span>
+            </button>
+          </div>
+
+          <!-- Search Results Cards Container -->
+          <div id="results-groups" class="flex flex-col gap-gutter-xl"></div>
+
+          <!-- Empty State -->
+          <div id="empty-state" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[28px] text-light-on-surface-variant" aria-hidden="true">search_off</span>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">No matching papers found</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Try another course code such as MPS-003 or MPS-001.</p>
+          </div>
+        </section>
+
+        <!-- All Courses Directory Section (Shown when user clicks "See all") -->
+        <section id="all-courses-section" hidden class="flex flex-col gap-gutter-md pb-section">
+          <div class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">All Courses</h2>
+            <button id="close-all-courses-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-secondary hover:underline">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+              <span data-design-text-token="label-sm">Close</span>
+            </button>
+          </div>
+          <div id="all-courses-list" class="flex flex-col gap-gutter-sm"></div>
+        </section>
+      </div>
+
+      <!-- Assignments Tab Panel -->
+      <div id="assignments-panel" role="tabpanel" aria-labelledby="mode-assignments" hidden class="flex flex-col gap-gutter-xl pb-section">
+        <section id="assignment-search-section" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">IGNOU Solved Assignments</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Search by course code to download solved IGNOU assignments.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <form id="assignment-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xs focus-within:border-light-primary-container">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant pl-gutter-sm shrink-0" aria-hidden="true">search</span>
+              <input id="assignment-search-input" type="search" aria-label="Search assignments by course code" placeholder="Enter course code, e.g. MPS-003" autocomplete="off" class="w-full min-w-0 bg-transparent border-0 p-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+              <button id="assignment-search-submit-btn" type="submit" aria-label="Search assignments" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-sm">Search</span>
+              </button>
+            </form>
+
+            <div id="assignment-quick-hints" class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Try:</span>
+              <button type="button" data-assignment-query="MPS-003" class="assignment-quick-chip font-mono text-mono-sm text-light-primary bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">MPS-003</button>
+              <button type="button" data-assignment-query="MPS-001" class="assignment-quick-chip font-mono text-mono-sm text-light-primary bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">MPS-001</button>
+              <button type="button" id="see-all-assignments-btn" class="font-label text-label-sm text-light-secondary bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">See all</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured / Sample Assignments (Shown by default before searching) -->
+        <section id="featured-assignments-section" class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Frequent Searches</h2>
+          <div id="featured-assignments-list" class="flex flex-col gap-gutter-md"></div>
+        </section>
+
+        <section id="assignment-results-section" hidden class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <p id="assignment-results-summary" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0 assignments</p>
+            <button id="clear-assignment-search-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-secondary hover:underline">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+              <span data-design-text-token="label-sm">Clear</span>
+            </button>
+          </div>
+
+          <div id="assignment-results-list" class="flex flex-col gap-gutter-md"></div>
+
+          <div id="assignment-empty-state" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[28px] text-light-on-surface-variant" aria-hidden="true">search_off</span>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">No matching assignments found</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Try another course code such as MPS-003 or MPS-001.</p>
+          </div>
+        </section>
+
+        <!-- All Assignments Directory Section (Shown when user clicks "See all") -->
+        <section id="assignment-all-courses-section" hidden class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">All Courses</h2>
+            <button id="close-all-assignments-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-secondary hover:underline">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+              <span data-design-text-token="label-sm">Close</span>
+            </button>
+          </div>
+          <div id="all-assignments-list" class="flex flex-col gap-gutter-sm"></div>
+        </section>
+      </div>
+
+    </main>
+
+    <!-- Download Options Popover / Dialog -->
+    <div id="lang-modal-backdrop" hidden class="fixed inset-0 bg-light-scrim/40 flex items-end sm:items-center justify-center p-gutter-lg z-50">
+      <div id="lang-modal" role="dialog" aria-modal="true" aria-labelledby="lang-modal-title" class="w-full max-w-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="min-w-0">
+            <span id="lang-modal-code" class="font-mono text-mono-sm text-light-primary block" data-design-text-token="mono-sm">MPS-003</span>
+            <h2 id="lang-modal-title" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Download Solved PYQ</h2>
+            <p id="lang-modal-subtitle" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Choose session and language.</p>
+          </div>
+          <!-- COMPONENT: button-icon -->
+          <button id="lang-modal-close" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close download options" class="inline-flex items-center justify-center w-8 h-8 shrink-0 rounded-sm text-light-on-surface-variant bg-light-surface-container-low border border-light-outline-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md min-w-0">
+          <div class="flex flex-col gap-gutter-xs relative min-w-0">
+            <span id="modal-session-label" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+              Year &amp; Session
+            </span>
+            <button id="session-dropdown-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="modal-session-label session-dropdown-value" class="w-full min-w-0 flex items-center justify-between gap-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <span id="session-dropdown-value" class="font-mono text-mono-md text-light-on-surface truncate" data-design-text-token="mono-md">—</span>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="session-dropdown-menu" hidden role="listbox" aria-labelledby="modal-session-label" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col divide-y divide-light-outline-variant"></div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs relative min-w-0">
+            <span id="modal-lang-label" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+              Language
+            </span>
+            <button id="lang-dropdown-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="modal-lang-label lang-dropdown-value" class="w-full min-w-0 flex items-center justify-between gap-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <span id="lang-dropdown-value" class="font-body text-body-md text-light-on-surface truncate" data-design-text-token="body-md">—</span>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="lang-dropdown-menu" hidden role="listbox" aria-labelledby="modal-lang-label" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col divide-y divide-light-outline-variant"></div>
+          </div>
+
+          <button id="modal-download-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md bg-light-primary-container text-light-on-primary rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Download</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Download Confirmation Toast -->
+    <div id="download-toast" hidden role="status" aria-live="polite" class="fixed bottom-gutter-lg left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-sm bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-md rounded flex items-center justify-between gap-gutter-md z-50">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <span class="material-symbols-outlined text-[18px] text-light-inverse-primary shrink-0" aria-hidden="true">download_done</span>
+        <span id="toast-message" class="font-body text-body-md truncate" data-design-text-token="body-md">Downloading PDF...</span>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      // In-memory catalogue, loaded from catalogue/*.json at startup.
+      const DATA = { courses: [], pyqs: [], assignments: [], languages: [] };
+      const courseTitleMap = new Map(); // code -> title
+      const langNameMap = new Map();    // ISO 639-3 code -> language name
+
+      let activeMode = 'pyqs';
+      let activeEntry = null;       // course entry currently shown in the download modal
+      let activeModalKind = 'pyq';  // 'pyq' | 'assignment'
+      let selectedSessionKey = null;
+      let selectedLangCode = null;
+      let toastTimer = null;
+
+      // ---- DOM references ----
+      const modeTabs = document.querySelectorAll('.mode-tab');
+      const pyqsPanel = document.getElementById('pyqs-panel');
+      const assignmentsPanel = document.getElementById('assignments-panel');
+
+      const assignmentSearchForm = document.getElementById('assignment-search-form');
+      const assignmentSearchInput = document.getElementById('assignment-search-input');
+      const assignmentQuickHints = document.getElementById('assignment-quick-hints');
+      const assignmentResultsSection = document.getElementById('assignment-results-section');
+      const assignmentResultsSummary = document.getElementById('assignment-results-summary');
+      const assignmentResultsList = document.getElementById('assignment-results-list');
+      const assignmentEmptyState = document.getElementById('assignment-empty-state');
+      const clearAssignmentSearchBtn = document.getElementById('clear-assignment-search-btn');
+      const seeAllAssignmentsBtn = document.getElementById('see-all-assignments-btn');
+      const assignmentAllCoursesSection = document.getElementById('assignment-all-courses-section');
+      const allAssignmentsList = document.getElementById('all-assignments-list');
+      const closeAllAssignmentsBtn = document.getElementById('close-all-assignments-btn');
+      const featuredAssignmentsSection = document.getElementById('featured-assignments-section');
+      const featuredAssignmentsList = document.getElementById('featured-assignments-list');
+
+      const searchForm = document.getElementById('paper-search-form');
+      const searchInput = document.getElementById('search-input');
+      const quickHints = document.getElementById('quick-hints');
+      const featuredPapersSection = document.getElementById('featured-papers-section');
+      const featuredPapersList = document.getElementById('featured-papers-list');
+      const resultsSection = document.getElementById('results-section');
+      const resultsSummary = document.getElementById('results-summary');
+      const resultsGroups = document.getElementById('results-groups');
+      const emptyState = document.getElementById('empty-state');
+      const clearBtn = document.getElementById('clear-search-btn');
+      const seeAllCoursesBtn = document.getElementById('see-all-courses-btn');
+      const allCoursesSection = document.getElementById('all-courses-section');
+      const allCoursesList = document.getElementById('all-courses-list');
+      const closeAllCoursesBtn = document.getElementById('close-all-courses-btn');
+
+      const langBackdrop = document.getElementById('lang-modal-backdrop');
+      const langCloseBtn = document.getElementById('lang-modal-close');
+      const langModalCode = document.getElementById('lang-modal-code');
+      const langModalTitle = document.getElementById('lang-modal-title');
+      const langModalSubtitle = document.getElementById('lang-modal-subtitle');
+      const sessionDropdownBtn = document.getElementById('session-dropdown-btn');
+      const sessionDropdownValue = document.getElementById('session-dropdown-value');
+      const sessionDropdownMenu = document.getElementById('session-dropdown-menu');
+      const langDropdownBtn = document.getElementById('lang-dropdown-btn');
+      const langDropdownValue = document.getElementById('lang-dropdown-value');
+      const langDropdownMenu = document.getElementById('lang-dropdown-menu');
+      const modalDownloadBtn = document.getElementById('modal-download-btn');
+      const toast = document.getElementById('download-toast');
+      const toastMessage = document.getElementById('toast-message');
+
+      // ---- small helpers ----
+      const cap = (s) => (s ? s.charAt(0).toUpperCase() + s.slice(1) : s);
+      const titleFor = (code) => courseTitleMap.get(code) || code;
+      const langNameFor = (code) => langNameMap.get(code) || code;
+      const sessionKeyOf = (r) => `${r.year}-${r.session}`;
+      const keyToLabel = (key) => {
+        const [y, s] = key.split('-');
+        return `${y} · ${cap(s)}`;
+      };
+      const basename = (path) => path.split('/').pop();
+      const emptyHint = (msg) =>
+        `<p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">${msg}</p>`;
+
+      function recordsFor(kind) {
+        return kind === 'assignment' ? DATA.assignments : DATA.pyqs;
+      }
+
+      // Parse a course code / query into { letters, digits } so loose input
+      // like "mps1", "mps 3", "mps-3", "mps003" all resolve the same way.
+      function parseCode(raw) {
+        const m = String(raw).trim().toUpperCase().match(/^([A-Z]+)[\s_-]*([0-9]*)$/);
+        if (!m) return null;
+        return { letters: m[1], digits: m[2] };
+      }
+
+      // Canonical IGNOU form: XXX-NNN (letters + zero-padded 3-digit number).
+      function canonicalCode(raw) {
+        const p = parseCode(raw);
+        if (!p || !p.digits) return String(raw).trim().toUpperCase();
+        return `${p.letters}-${p.digits.padStart(3, '0')}`;
+      }
+
+      // Does a course entry match the user's (possibly loose) query?
+      function matchesQuery(entry, rawQuery) {
+        const q = rawQuery.trim();
+        if (!q) return false;
+        const pq = parseCode(q);
+        const pc = parseCode(entry.code);
+        if (pq && pc && pc.letters.startsWith(pq.letters)) {
+          if (pq.digits === '') return true; // letters-only prefix match
+          return parseInt(pc.digits, 10) === parseInt(pq.digits, 10);
+        }
+        // fallback: separator-insensitive code match or title match
+        const flat = (s) => s.toUpperCase().replace(/[\s_-]/g, '');
+        return flat(entry.code).includes(flat(q)) || entry.title.toUpperCase().includes(q.toUpperCase());
+      }
+
+      // Build one entry per course (from courses.json), attaching its records.
+      // Courses with no records are still listed (shown as unavailable).
+      function allEntries(kind) {
+        const recs = recordsFor(kind);
+        return DATA.courses
+          .map((c) => ({
+            code: c.code,
+            title: c.title,
+            records: recs.filter((r) => canonicalCode(r.code) === c.code),
+          }))
+          .sort((a, b) => a.code.localeCompare(b.code));
+      }
+
+      function entryFor(code, kind) {
+        return allEntries(kind).find((e) => e.code === code) || null;
+      }
+
+      function sessionKeysOf(entry) {
+        const keys = [...new Set(entry.records.map(sessionKeyOf))];
+        return keys.sort((a, b) => b.localeCompare(a)); // newest first
+      }
+
+      function latestSessionLabel(entry) {
+        const keys = sessionKeysOf(entry);
+        return keys.length ? keyToLabel(keys[0]) : '';
+      }
+
+      function langsForSession(entry, key) {
+        return [...new Set(entry.records.filter((r) => sessionKeyOf(r) === key).map((r) => r.language))];
+      }
+
+      function findRecord(entry, key, langCode) {
+        return entry.records.find((r) => sessionKeyOf(r) === key && r.language === langCode) || null;
+      }
+
+      function triggerDownload(file) {
+        const a = document.createElement('a');
+        a.href = file;
+        a.download = basename(file);
+        a.target = '_blank';
+        a.rel = 'noopener';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      }
+
+      function showToast(message) {
+        toastMessage.textContent = message;
+        toast.hidden = false;
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
+      }
+
+      // ---- card markup ----
+      function buildCardHtml(entry, kind) {
+        const available = entry.records.length > 0;
+        const source = kind === 'assignment' ? 'assignment' : 'pyq';
+        const subtitle = kind === 'assignment'
+          ? (available ? 'Solved Assignment' : 'Not available yet')
+          : (available ? latestSessionLabel(entry) : 'Not available yet');
+
+        const borderAccent = available ? 'border-l-light-primary-container' : 'border-l-light-outline-variant';
+        const iconBg = available ? 'text-light-primary-container' : 'text-light-on-surface-variant';
+        const iconName = available ? 'check_circle' : 'block';
+
+        const actionButton = available
+          ? `<button type="button" data-entry-code="${entry.code}" data-entry-kind="${source}" aria-label="Download ${entry.code} ${kind === 'assignment' ? 'solved assignment' : 'solved paper'}" class="download-trigger inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary rounded-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span><span class="font-label text-label-sm" data-design-text-token="label-sm">Download</span></button>`
+          : `<button type="button" disabled aria-label="Unavailable for ${entry.code}" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-surface-container-high text-light-on-surface-variant rounded-sm opacity-60 cursor-not-allowed"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">block</span><span class="font-label text-label-sm" data-design-text-token="label-sm">Unavailable</span></button>`;
+
+        return `
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant border-l-4 ${borderAccent} rounded overflow-hidden">
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-9 h-9 shrink-0 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center ${iconBg}">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">${iconName}</span>
+                </div>
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-light-on-surface break-words" data-design-text-token="title-md">${entry.code} · ${entry.title}</h3>
+                  <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">${subtitle}</p>
+                </div>
+              </div>
+              <footer class="shrink-0">${actionButton}</footer>
+            </div>
+          </article>
+        `;
+      }
+
+      function directoryItemHtml(entry, kind) {
+        const codeAttr = kind === 'assignment' ? 'data-assignment-code' : 'data-course-code';
+        const cls = kind === 'assignment' ? 'assignment-directory-item' : 'course-directory-item';
+        return `
+          <button type="button" ${codeAttr}="${entry.code}" class="${cls} w-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="min-w-0">
+              <span class="font-mono text-mono-md text-light-primary block" data-design-text-token="mono-md">${entry.code}</span>
+              <span class="font-title text-title-md text-light-on-surface block break-words" data-design-text-token="title-md">${entry.title}</span>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+        `;
+      }
+
+      // ---- PYQ panel rendering ----
+      function renderFeaturedPapers() {
+        const entries = allEntries('pyq').filter((e) => e.records.length > 0).slice(0, 3);
+        featuredPapersList.innerHTML = entries.length
+          ? entries.map((e) => buildCardHtml(e, 'pyq')).join('')
+          : emptyHint('No solved papers available yet.');
+      }
+
+      function renderResults(entries) {
+        featuredPapersSection.hidden = true;
+        resultsSection.hidden = false;
+        resultsSummary.textContent = `${entries.length} ${entries.length === 1 ? 'course' : 'courses'}`;
+        if (entries.length === 0) {
+          resultsGroups.innerHTML = '';
+          emptyState.hidden = false;
+          return;
+        }
+        emptyState.hidden = true;
+        resultsGroups.innerHTML =
+          `<div class="flex flex-col gap-gutter-md">${entries.map((e) => buildCardHtml(e, 'pyq')).join('')}</div>`;
+      }
+
+      function openAllCourses() {
+        allCoursesList.innerHTML = allEntries('pyq').map((e) => directoryItemHtml(e, 'pyq')).join('');
+        featuredPapersSection.hidden = true;
+        resultsSection.hidden = true;
+        allCoursesSection.hidden = false;
+      }
+
+      function resetPaperSearch() {
+        searchInput.value = '';
+        resultsSection.hidden = true;
+        resultsGroups.innerHTML = '';
+        emptyState.hidden = true;
+        allCoursesSection.hidden = true;
+        featuredPapersSection.hidden = false;
+      }
+
+      function runSearch(query) {
+        const trimmed = query.trim();
+        if (!trimmed) { resetPaperSearch(); return; }
+        allCoursesSection.hidden = true;
+        renderResults(allEntries('pyq').filter((e) => matchesQuery(e, trimmed)));
+      }
+
+      // ---- Assignment panel rendering ----
+      function renderFeaturedAssignments() {
+        const entries = allEntries('assignment').filter((e) => e.records.length > 0).slice(0, 3);
+        featuredAssignmentsList.innerHTML = entries.length
+          ? entries.map((e) => buildCardHtml(e, 'assignment')).join('')
+          : emptyHint('No solved assignments available yet.');
+      }
+
+      function renderAssignmentResults(entries) {
+        featuredAssignmentsSection.hidden = true;
+        assignmentResultsSection.hidden = false;
+        assignmentResultsSummary.textContent = `${entries.length} ${entries.length === 1 ? 'course' : 'courses'}`;
+        if (entries.length === 0) {
+          assignmentResultsList.innerHTML = '';
+          assignmentEmptyState.hidden = false;
+          return;
+        }
+        assignmentEmptyState.hidden = true;
+        assignmentResultsList.innerHTML = entries.map((e) => buildCardHtml(e, 'assignment')).join('');
+      }
+
+      function openAllAssignments() {
+        allAssignmentsList.innerHTML = allEntries('assignment').map((e) => directoryItemHtml(e, 'assignment')).join('');
+        featuredAssignmentsSection.hidden = true;
+        assignmentResultsSection.hidden = true;
+        assignmentAllCoursesSection.hidden = false;
+      }
+
+      function resetAssignmentSearch() {
+        assignmentSearchInput.value = '';
+        assignmentResultsSection.hidden = true;
+        assignmentResultsList.innerHTML = '';
+        assignmentEmptyState.hidden = true;
+        assignmentAllCoursesSection.hidden = true;
+        featuredAssignmentsSection.hidden = false;
+      }
+
+      function runAssignmentSearch(query, openPopupIfMatch = false) {
+        const trimmed = query.trim();
+        if (!trimmed) { resetAssignmentSearch(); return; }
+        assignmentAllCoursesSection.hidden = true;
+        const matched = allEntries('assignment').filter((e) => matchesQuery(e, trimmed));
+        renderAssignmentResults(matched);
+        if (openPopupIfMatch && matched.length > 0 && matched[0].records.length > 0) {
+          openLanguageModal(matched[0], 'assignment');
+        }
+      }
+
+      // ---- download modal ----
+      function renderSessionMenu(entry) {
+        const keys = sessionKeysOf(entry);
+        sessionDropdownMenu.innerHTML = keys
+          .map((key) => {
+            const isSelected = key === selectedSessionKey;
+            return `
+              <button type="button" role="option" aria-selected="${isSelected}" data-session="${key}" class="w-full text-left px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm font-mono text-mono-sm ${isSelected ? 'bg-light-surface-variant text-light-primary' : 'text-light-on-surface hover:bg-light-surface-container-low'} transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="mono-sm">${keyToLabel(key)}</span>
+                ${isSelected ? '<span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">check</span>' : ''}
+              </button>`;
+          })
+          .join('');
+      }
+
+      function renderLangMenu(entry) {
+        const langs = selectedSessionKey ? langsForSession(entry, selectedSessionKey) : [];
+        langDropdownMenu.innerHTML = langs
+          .map((code) => {
+            const isSelected = code === selectedLangCode;
+            return `
+              <button type="button" role="option" aria-selected="${isSelected}" data-lang="${code}" class="w-full text-left px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm font-body text-body-md ${isSelected ? 'bg-light-surface-variant text-light-primary' : 'text-light-on-surface hover:bg-light-surface-container-low'} transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="body-md">${langNameFor(code)}</span>
+                ${isSelected ? '<span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">check</span>' : ''}
+              </button>`;
+          })
+          .join('');
+      }
+
+      function syncSessionAndLang(entry) {
+        sessionDropdownValue.textContent = selectedSessionKey ? keyToLabel(selectedSessionKey) : '—';
+        const langs = selectedSessionKey ? langsForSession(entry, selectedSessionKey) : [];
+        if (!langs.includes(selectedLangCode)) selectedLangCode = langs[0] || null;
+        langDropdownValue.textContent = selectedLangCode ? langNameFor(selectedLangCode) : '—';
+        renderSessionMenu(entry);
+        renderLangMenu(entry);
+      }
+
+      function openLanguageModal(entry, kind) {
+        activeEntry = entry;
+        activeModalKind = kind;
+        langModalCode.textContent = entry.code;
+        langModalTitle.textContent = kind === 'assignment' ? 'Download Solved Assignment' : 'Download Solved PYQ';
+        langModalSubtitle.textContent = entry.title;
+
+        const keys = sessionKeysOf(entry);
+        selectedSessionKey = keys[0] || null;
+        const langs = selectedSessionKey ? langsForSession(entry, selectedSessionKey) : [];
+        selectedLangCode = langs[0] || null;
+
+        sessionDropdownMenu.hidden = true;
+        sessionDropdownBtn.setAttribute('aria-expanded', 'false');
+        langDropdownMenu.hidden = true;
+        langDropdownBtn.setAttribute('aria-expanded', 'false');
+
+        syncSessionAndLang(entry);
+        langBackdrop.hidden = false;
+      }
+
+      function closeLanguageModal() {
+        sessionDropdownMenu.hidden = true;
+        sessionDropdownBtn.setAttribute('aria-expanded', 'false');
+        langDropdownMenu.hidden = true;
+        langDropdownBtn.setAttribute('aria-expanded', 'false');
+        langBackdrop.hidden = true;
+        activeEntry = null;
+      }
+
+      // ---- events ----
+      function setMode(mode) {
+        activeMode = mode;
+        modeTabs.forEach((tab) => {
+          const isSelected = tab.dataset.mode === mode;
+          tab.setAttribute('aria-selected', String(isSelected));
+          tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+          tab.className = isSelected
+            ? 'mode-tab px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change ease-state-change'
+            : 'mode-tab px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+        });
+        pyqsPanel.hidden = mode !== 'pyqs';
+        assignmentsPanel.hidden = mode !== 'assignments';
+      }
+
+      modeTabs.forEach((tab) => tab.addEventListener('click', () => setMode(tab.dataset.mode)));
+
+      searchForm.addEventListener('submit', (e) => { e.preventDefault(); runSearch(searchInput.value); });
+      searchInput.addEventListener('input', () => {
+        if (searchInput.value.trim() === '') resetPaperSearch();
+        else runSearch(searchInput.value);
+      });
+      quickHints.addEventListener('click', (e) => {
+        const chip = e.target.closest('.quick-chip');
+        if (!chip) return;
+        searchInput.value = chip.dataset.quickQuery;
+        runSearch(chip.dataset.quickQuery);
+      });
+      seeAllCoursesBtn.addEventListener('click', openAllCourses);
+      closeAllCoursesBtn.addEventListener('click', resetPaperSearch);
+      clearBtn.addEventListener('click', resetPaperSearch);
+      allCoursesList.addEventListener('click', (e) => {
+        const item = e.target.closest('.course-directory-item');
+        if (!item) return;
+        searchInput.value = item.dataset.courseCode;
+        runSearch(item.dataset.courseCode);
+      });
+
+      assignmentSearchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        runAssignmentSearch(assignmentSearchInput.value, true);
+      });
+      assignmentSearchInput.addEventListener('input', () => {
+        if (assignmentSearchInput.value.trim() === '') resetAssignmentSearch();
+        else runAssignmentSearch(assignmentSearchInput.value, false);
+      });
+      assignmentQuickHints.addEventListener('click', (e) => {
+        const chip = e.target.closest('.assignment-quick-chip');
+        if (!chip) return;
+        assignmentSearchInput.value = chip.dataset.assignmentQuery;
+        runAssignmentSearch(chip.dataset.assignmentQuery, true);
+      });
+      seeAllAssignmentsBtn.addEventListener('click', openAllAssignments);
+      closeAllAssignmentsBtn.addEventListener('click', resetAssignmentSearch);
+      clearAssignmentSearchBtn.addEventListener('click', resetAssignmentSearch);
+      allAssignmentsList.addEventListener('click', (e) => {
+        const item = e.target.closest('.assignment-directory-item');
+        if (!item) return;
+        assignmentSearchInput.value = item.dataset.assignmentCode;
+        runAssignmentSearch(item.dataset.assignmentCode, false);
+      });
+
+      // Download-trigger clicks (cards in both panels, delegated at main).
+      document.getElementById('main-content').addEventListener('click', (e) => {
+        const trigger = e.target.closest('.download-trigger');
+        if (!trigger) return;
+        const entry = entryFor(trigger.dataset.entryCode, trigger.dataset.entryKind);
+        if (entry && entry.records.length > 0) openLanguageModal(entry, trigger.dataset.entryKind);
+      });
+
+      sessionDropdownBtn.addEventListener('click', () => {
+        const isOpen = !sessionDropdownMenu.hidden;
+        sessionDropdownMenu.hidden = isOpen;
+        sessionDropdownBtn.setAttribute('aria-expanded', String(!isOpen));
+        langDropdownMenu.hidden = true;
+        langDropdownBtn.setAttribute('aria-expanded', 'false');
+      });
+      sessionDropdownMenu.addEventListener('click', (e) => {
+        const option = e.target.closest('button[data-session]');
+        if (!option || !activeEntry) return;
+        selectedSessionKey = option.dataset.session;
+        sessionDropdownMenu.hidden = true;
+        sessionDropdownBtn.setAttribute('aria-expanded', 'false');
+        syncSessionAndLang(activeEntry);
+      });
+
+      langDropdownBtn.addEventListener('click', () => {
+        const isOpen = !langDropdownMenu.hidden;
+        langDropdownMenu.hidden = isOpen;
+        langDropdownBtn.setAttribute('aria-expanded', String(!isOpen));
+        sessionDropdownMenu.hidden = true;
+        sessionDropdownBtn.setAttribute('aria-expanded', 'false');
+      });
+      langDropdownMenu.addEventListener('click', (e) => {
+        const option = e.target.closest('button[data-lang]');
+        if (!option || !activeEntry) return;
+        selectedLangCode = option.dataset.lang;
+        langDropdownValue.textContent = langNameFor(selectedLangCode);
+        langDropdownMenu.hidden = true;
+        langDropdownBtn.setAttribute('aria-expanded', 'false');
+        renderLangMenu(activeEntry);
+      });
+
+      modalDownloadBtn.addEventListener('click', () => {
+        if (!activeEntry || !selectedSessionKey || !selectedLangCode) return;
+        const record = findRecord(activeEntry, selectedSessionKey, selectedLangCode);
+        const code = activeEntry.code;
+        const sessionLabel = keyToLabel(selectedSessionKey);
+        const langName = langNameFor(selectedLangCode);
+        closeLanguageModal();
+        if (record && record.file) {
+          triggerDownload(record.file);
+          showToast(`Downloading ${code} · ${sessionLabel} (${langName})`);
+        } else {
+          showToast(`File not found for ${code}`);
+        }
+      });
+
+      langCloseBtn.addEventListener('click', closeLanguageModal);
+      langBackdrop.addEventListener('click', (e) => { if (e.target === langBackdrop) closeLanguageModal(); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !langBackdrop.hidden) closeLanguageModal();
+      });
+
+      // ---- bootstrap ----
+      function buildIndexes() {
+        courseTitleMap.clear();
+        langNameMap.clear();
+        DATA.courses.forEach((c) => courseTitleMap.set(c.code, c.name));
+        DATA.languages.forEach((l) => langNameMap.set(l.code, l.name));
+      }
+
+      function renderAll() {
+        renderFeaturedPapers();
+        renderFeaturedAssignments();
+      }
+
+      async function loadData() {
+        try {
+          const [courses, pyqs, assignments, languages] = await Promise.all([
+            fetch('catalogue/courses.json').then((r) => r.json()),
+            fetch('catalogue/pyqs.json').then((r) => r.json()),
+            fetch('catalogue/assignments.json').then((r) => r.json()),
+            fetch('catalogue/languages.json').then((r) => r.json()),
+          ]);
+          DATA.courses = courses;
+          DATA.pyqs = pyqs;
+          DATA.assignments = assignments;
+          DATA.languages = languages;
+          buildIndexes();
+          renderAll();
+        } catch (err) {
+          console.error('Failed to load catalogue data:', err);
+          const msg = emptyHint(
+            'Could not load catalogue data. Open this page from a local web server ' +
+            '(e.g. run <span class="font-mono text-mono-sm">python -m http.server</span> in the project folder, ' +
+            'then visit <span class="font-mono text-mono-sm">http://localhost:8000</span>) — ' +
+            'opening the HTML file directly blocks data loading.'
+          );
+          featuredPapersList.innerHTML = msg;
+          featuredAssignmentsList.innerHTML = msg;
+        }
+      }
+
+      loadData();
+    })();
+  </script>
+
+
+</body></html>
