@@ -165,25 +165,25 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Minimalist Brand Header -->
     <header class="flex items-center justify-between gap-gutter-md pb-gutter-xl">
-      <div class="flex items-center gap-gutter-sm">
+      <a href="https://www.wily.in/" aria-label="Wily home" class="flex items-center gap-gutter-sm rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
         <div class="w-8 h-8 rounded-sm bg-light-primary-container text-light-on-primary flex items-center justify-center">
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
         </div>
         <div>
-          <span class="font-headline text-headline-sm text-light-on-surface block leading-none" data-design-text-token="headline-sm">IGNOU PYQs &amp; Assignments</span>
+          <span class="font-headline text-headline-sm text-light-on-surface block leading-none" data-design-text-token="headline-sm">IGNOU Solutions By Wily</span>
         </div>
-      </div>
+      </a>
     </header>
 
     <!-- Main Content -->
     <main id="main-content" class="flex-1 flex flex-col gap-gutter-xl">
 
       <!-- Top-Level Mode Switcher: PYQs | Assignments -->
-      <div role="tablist" aria-label="Resource type" class="grid grid-cols-2 p-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded gap-gutter-xs">
-        <button type="button" role="tab" id="mode-pyqs" data-mode="pyqs" aria-selected="true" tabindex="0" class="mode-tab px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change ease-state-change">
+      <div role="tablist" aria-label="Resource type" class="grid grid-cols-2 p-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded gap-gutter-xs">
+        <button type="button" role="tab" id="mode-pyqs" data-mode="pyqs" aria-selected="true" tabindex="0" class="mode-tab px-gutter-sm py-gutter-sm rounded-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change ease-state-change">
           <span class="font-label text-label-sm" data-design-text-token="label-sm">Exam Papers</span>
         </button>
-        <button type="button" role="tab" id="mode-assignments" data-mode="assignments" aria-selected="false" tabindex="-1" class="mode-tab px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+        <button type="button" role="tab" id="mode-assignments" data-mode="assignments" aria-selected="false" tabindex="-1" class="mode-tab px-gutter-sm py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
           <span class="font-label text-label-sm" data-design-text-token="label-sm">Assignments</span>
         </button>
       </div>
@@ -203,10 +203,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col gap-gutter-sm">
             <!-- Search Form -->
             <!-- COMPONENT: searchbar-standard -->
-            <form id="paper-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xs focus-within:border-light-primary-container">
-              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant pl-gutter-sm shrink-0" aria-hidden="true">search</span>
+            <form id="paper-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md focus-within:border-light-primary-container">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant shrink-0" aria-hidden="true">search</span>
               <input id="search-input" type="search" aria-label="Search by course code" placeholder="Enter course code, e.g. MPS-003" autocomplete="off" class="w-full min-w-0 bg-transparent border-0 p-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
-              <button id="search-submit-btn" type="submit" aria-label="Search papers" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <button id="search-submit-btn" type="submit" aria-label="Search papers" class="shrink-0 w-32 inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
                 <span data-design-text-token="label-sm">Search</span>
               </button>
             </form>
@@ -271,10 +271,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <div class="flex flex-col gap-gutter-sm">
-            <form id="assignment-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xs focus-within:border-light-primary-container">
-              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant pl-gutter-sm shrink-0" aria-hidden="true">search</span>
+            <form id="assignment-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md focus-within:border-light-primary-container">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant shrink-0" aria-hidden="true">search</span>
               <input id="assignment-search-input" type="search" aria-label="Search assignments by course code" placeholder="Enter course code, e.g. MPS-003" autocomplete="off" class="w-full min-w-0 bg-transparent border-0 p-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
-              <button id="assignment-search-submit-btn" type="submit" aria-label="Search assignments" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <button id="assignment-search-submit-btn" type="submit" aria-label="Search assignments" class="shrink-0 w-32 inline-flex items-center justify-center px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary rounded-sm font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
                 <span data-design-text-token="label-sm">Search</span>
               </button>
             </form>
@@ -386,7 +386,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <script>
     (function () {
       // In-memory catalogue, loaded from catalogue/*.json at startup.
-      const DATA = { courses: [], pyqs: [], assignments: [], languages: [] };
+      const DATA = { courses: [], pyqs: [], assignments: [], languages: [], ads: [] };
       const courseTitleMap = new Map(); // code -> title
       const langNameMap = new Map();    // ISO 639-3 code -> language name
 
@@ -553,15 +553,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         const source = kind === 'assignment' ? 'assignment' : 'pyq';
         const subtitle = kind === 'assignment'
           ? (available ? 'Solved Assignment' : 'Not available yet')
-          : (available ? latestSessionLabel(entry) : 'Not available yet');
+          : (available ? 'Solved Paper' : 'Not available yet');
 
         const borderAccent = available ? 'border-l-light-primary-container' : 'border-l-light-outline-variant';
         const iconBg = available ? 'text-light-primary-container' : 'text-light-on-surface-variant';
         const iconName = available ? 'check_circle' : 'block';
 
         const actionButton = available
-          ? `<button type="button" data-entry-code="${entry.code}" data-entry-kind="${source}" aria-label="Download ${entry.code} ${kind === 'assignment' ? 'solved assignment' : 'solved paper'}" class="download-trigger inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary rounded-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span><span class="font-label text-label-sm" data-design-text-token="label-sm">Download</span></button>`
-          : `<button type="button" disabled aria-label="Unavailable for ${entry.code}" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-surface-container-high text-light-on-surface-variant rounded-sm opacity-60 cursor-not-allowed"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">block</span><span class="font-label text-label-sm" data-design-text-token="label-sm">Unavailable</span></button>`;
+          ? `<button type="button" data-entry-code="${entry.code}" data-entry-kind="${source}" aria-label="Download ${entry.code} ${kind === 'assignment' ? 'solved assignment' : 'solved paper'}" class="download-trigger w-32 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary rounded-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span><span class="font-label text-label-sm" data-design-text-token="label-sm">Download</span></button>`
+          : `<button type="button" disabled aria-label="Unavailable for ${entry.code}" class="w-32 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-surface-container-high text-light-on-surface-variant rounded-sm opacity-60 cursor-not-allowed"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">block</span><span class="font-label text-label-sm" data-design-text-token="label-sm">Unavailable</span></button>`;
 
         return `
           <!-- COMPONENT: card-action -->
@@ -582,6 +582,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         `;
       }
 
+      // Promo/advertising card (from ads.json): title + url, action is "Visit".
+      function buildAdCardHtml(ad) {
+        return `
+          <!-- COMPONENT: card-action (ad) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="ad" class="bg-light-surface-container-lowest border border-light-outline-variant border-l-4 border-l-light-tertiary-container rounded overflow-hidden">
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-9 h-9 shrink-0 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-tertiary">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">campaign</span>
+                </div>
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-light-on-surface break-words" data-design-text-token="title-md">${ad.title}</h3>
+                  <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Resource</p>
+                </div>
+              </div>
+              <footer class="shrink-0">
+                <a href="${ad.url}" target="_blank" rel="noopener sponsored" aria-label="Visit ${ad.title}" class="w-32 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-tertiary-container text-light-on-tertiary rounded-sm transition-colors duration-state-change ease-state-change hover:bg-light-tertiary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-tertiary">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Visit</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+        `;
+      }
+
+      // Interleave ads with real cards: ad, card, ad, card, … (ads cycle).
+      function interleaveAds(cardHtmls) {
+        if (!DATA.ads.length) return cardHtmls.join('');
+        const out = [];
+        cardHtmls.forEach((card, i) => {
+          out.push(buildAdCardHtml(DATA.ads[i % DATA.ads.length]));
+          out.push(card);
+        });
+        return out.join('');
+      }
+
       function directoryItemHtml(entry, kind) {
         const codeAttr = kind === 'assignment' ? 'data-assignment-code' : 'data-course-code';
         const cls = kind === 'assignment' ? 'assignment-directory-item' : 'course-directory-item';
@@ -600,7 +637,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       function renderFeaturedPapers() {
         const entries = allEntries('pyq').filter((e) => e.records.length > 0).slice(0, 3);
         featuredPapersList.innerHTML = entries.length
-          ? entries.map((e) => buildCardHtml(e, 'pyq')).join('')
+          ? interleaveAds(entries.map((e) => buildCardHtml(e, 'pyq')))
           : emptyHint('No solved papers available yet.');
       }
 
@@ -615,7 +652,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
         emptyState.hidden = true;
         resultsGroups.innerHTML =
-          `<div class="flex flex-col gap-gutter-md">${entries.map((e) => buildCardHtml(e, 'pyq')).join('')}</div>`;
+          `<div class="flex flex-col gap-gutter-md">${interleaveAds(entries.map((e) => buildCardHtml(e, 'pyq')))}</div>`;
       }
 
       function openAllCourses() {
@@ -645,7 +682,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       function renderFeaturedAssignments() {
         const entries = allEntries('assignment').filter((e) => e.records.length > 0).slice(0, 3);
         featuredAssignmentsList.innerHTML = entries.length
-          ? entries.map((e) => buildCardHtml(e, 'assignment')).join('')
+          ? interleaveAds(entries.map((e) => buildCardHtml(e, 'assignment')))
           : emptyHint('No solved assignments available yet.');
       }
 
@@ -659,7 +696,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           return;
         }
         assignmentEmptyState.hidden = true;
-        assignmentResultsList.innerHTML = entries.map((e) => buildCardHtml(e, 'assignment')).join('');
+        assignmentResultsList.innerHTML = interleaveAds(entries.map((e) => buildCardHtml(e, 'assignment')));
       }
 
       function openAllAssignments() {
@@ -765,8 +802,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           tab.setAttribute('aria-selected', String(isSelected));
           tab.setAttribute('tabindex', isSelected ? '0' : '-1');
           tab.className = isSelected
-            ? 'mode-tab px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change ease-state-change'
-            : 'mode-tab px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+            ? 'mode-tab px-gutter-sm py-gutter-sm rounded-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change ease-state-change'
+            : 'mode-tab px-gutter-sm py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
         });
         pyqsPanel.hidden = mode !== 'pyqs';
         assignmentsPanel.hidden = mode !== 'assignments';
@@ -906,6 +943,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           DATA.pyqs = pyqs;
           DATA.assignments = assignments;
           DATA.languages = languages;
+          // Ads are optional — a missing/empty ads.json must not break the app.
+          DATA.ads = await fetch('catalogue/ads.json').then((r) => (r.ok ? r.json() : [])).catch(() => []);
           buildIndexes();
           renderAll();
         } catch (err) {
@@ -925,5 +964,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     })();
   </script>
 
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9efe47b9a9134b7987133ccf4da12dd2"}'></script><!-- End Cloudflare Web Analytics -->
 
 </body></html>
