@@ -501,7 +501,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         return DATA.courses
           .map((c) => ({
             code: c.code,
-            title: c.title,
+            title: c.name,
             records: recs.filter((r) => canonicalCode(r.code) === c.code),
           }))
           .sort((a, b) => a.code.localeCompare(b.code));
