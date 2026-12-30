@@ -1,7 +1,56 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IGNOU Previous Year Question Papers &amp; Assignments</title>
+  <title>Free IGNOU Solved Assignments &amp; Previous Year Question Papers | Wily</title>
+  <meta name="description" content="Download free solved IGNOU assignments and previous year question papers (PYQs) by course code. Multiple sessions and languages, updated regularly — by Wily.">
+  <meta name="keywords" content="IGNOU solved assignments, free IGNOU assignment solution, IGNOU previous year question papers, IGNOU PYQ, IGNOU question papers, IGNOU solved papers">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Wily">
+  <link rel="canonical" href="https://ignou.wily.in/">
+  <meta name="theme-color" content="#004373">
+
+  <!-- Open Graph (Facebook, WhatsApp, LinkedIn previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wily">
+  <meta property="og:title" content="Free IGNOU Solved Assignments &amp; Previous Year Question Papers">
+  <meta property="og:description" content="Download free solved IGNOU assignments and previous year question papers (PYQs) by course code — multiple sessions and languages.">
+  <meta property="og:url" content="https://ignou.wily.in/">
+  <meta property="og:image" content="https://ignou.wily.in/og-image.png">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free IGNOU Solved Assignments &amp; Previous Year Question Papers">
+  <meta name="twitter:description" content="Download free solved IGNOU assignments and PYQs by course code — multiple sessions and languages.">
+  <meta name="twitter:image" content="https://ignou.wily.in/og-image.png">
+
+  <!-- Structured data: helps Google understand the site + enables sitelinks search box -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ignou.wily.in/#website",
+        "url": "https://ignou.wily.in/",
+        "name": "IGNOU Solutions by Wily",
+        "description": "Free solved IGNOU assignments and previous year question papers (PYQs).",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://www.wily.in/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": { "@type": "EntryPoint", "urlTemplate": "https://ignou.wily.in/?q={search_term_string}" },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.wily.in/#organization",
+        "name": "Wily",
+        "url": "https://www.wily.in/"
+      }
+    ]
+  }
+  </script>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -931,6 +980,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         renderFeaturedAssignments();
       }
 
+      // Support shareable/indexable links like ?q=MPS-003 and ?tab=assignments.
+      function applyDeepLink() {
+        const params = new URLSearchParams(location.search);
+        if (params.get('tab') === 'assignments') setMode('assignments');
+        const q = params.get('q');
+        if (!q) return;
+        if (activeMode === 'assignments') {
+          assignmentSearchInput.value = q;
+          runAssignmentSearch(q, false);
+        } else {
+          searchInput.value = q;
+          runSearch(q);
+        }
+      }
+
       async function loadData() {
         try {
           const [courses, pyqs, assignments, languages] = await Promise.all([
@@ -947,6 +1011,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           DATA.ads = await fetch('catalogue/ads.json').then((r) => (r.ok ? r.json() : [])).catch(() => []);
           buildIndexes();
           renderAll();
+          applyDeepLink();
         } catch (err) {
           console.error('Failed to load catalogue data:', err);
           const msg = emptyHint(
